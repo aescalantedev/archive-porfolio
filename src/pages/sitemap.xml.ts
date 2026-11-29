@@ -12,20 +12,20 @@ export const GET: APIRoute = async () => {
 
   const staticRoutes = [
     { path: '/', priority: '1.0', changefreq: 'weekly', lastmod: today },
-    { path: '/cv', priority: '0.9', changefreq: 'monthly', lastmod: today },
-    { path: '/archive', priority: '0.8', changefreq: 'weekly', lastmod: today },
-    { path: '/blog', priority: '0.8', changefreq: 'weekly', lastmod: today },
+    { path: '/cv/', priority: '0.9', changefreq: 'monthly', lastmod: today },
+    { path: '/archive/', priority: '0.8', changefreq: 'weekly', lastmod: today },
+    { path: '/blog/', priority: '0.8', changefreq: 'weekly', lastmod: today },
   ];
 
   const projectRoutes = projects.map((project) => ({
-    path: `/project/${project.id}`,
+    path: `/project/${project.id}/`,
     priority: '0.8',
     changefreq: 'monthly',
     lastmod: today,
   }));
 
   const blogRoutes = blogPosts.map((post) => ({
-    path: `/blog/${post.id}`,
+    path: `/blog/${post.id}/`,
     priority: '0.7',
     changefreq: 'monthly',
     lastmod: post.data.pubDate.toISOString().split('T')[0],

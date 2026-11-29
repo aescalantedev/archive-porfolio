@@ -636,7 +636,7 @@ export const archiveProjects: Record<'en' | 'es', ArchiveProject[]> = {
       category: "Workstation ADB & scrcpy",
       role: "Ingeniero de Sistemas y Escritorio",
       stack: ["Rust", "Tauri v2", "React 19", "TypeScript", "scrcpy-server", "ADB"],
-      links: [{ label: "Caso de Estudio", url: "/project/08" }]
+      links: [{ label: "Caso de Estudio", url: "/project/08/" }]
     },
     {
       year: "2026",
@@ -652,7 +652,7 @@ export const archiveProjects: Record<'en' | 'es', ArchiveProject[]> = {
       category: "Logística y Transporte",
       role: "Arquitecto Principal — Web y Móvil",
       stack: ["SAPUI5", "OpenUI5", "Fiori 3", "Kotlin", "Jetpack Compose M3", "Mapbox GL JS"],
-      links: [{ label: "Caso de Estudio", url: "/project/01" }]
+      links: [{ label: "Caso de Estudio", url: "/project/01/" }]
     },
     {
       year: "2024",
@@ -702,7 +702,7 @@ export const archiveProjects: Record<'en' | 'es', ArchiveProject[]> = {
       category: "ADB & scrcpy Desktop Workstation",
       role: "Systems & Desktop Engineer",
       stack: ["Rust", "Tauri v2", "React 19", "TypeScript", "scrcpy-server", "ADB"],
-      links: [{ label: "Case Study", url: "/project/08" }]
+      links: [{ label: "Case Study", url: "/project/08/" }]
     },
     {
       year: "2026",
@@ -718,7 +718,7 @@ export const archiveProjects: Record<'en' | 'es', ArchiveProject[]> = {
       category: "Enterprise Logistics",
       role: "Lead Architect — Web & Mobile",
       stack: ["SAPUI5", "OpenUI5", "Fiori 3", "Kotlin", "Jetpack Compose M3", "Mapbox GL JS"],
-      links: [{ label: "Case Study", url: "/project/01" }]
+      links: [{ label: "Case Study", url: "/project/01/" }]
     },
     {
       year: "2024",

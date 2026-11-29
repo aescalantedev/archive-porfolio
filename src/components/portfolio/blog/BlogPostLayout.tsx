@@ -42,7 +42,7 @@ const BlogPostLayoutContent: React.FC<BlogPostLayoutProps> = ({
       const basePath = match[1];
       const urlLang = match[2];
       if (urlLang !== lang) {
-        window.location.href = `${basePath}-${lang}`;
+        window.location.href = `${basePath}-${lang}/`;
       }
     }
   }, [lang, slug, postLang]);
@@ -82,7 +82,7 @@ const BlogPostLayoutContent: React.FC<BlogPostLayoutProps> = ({
           {/* Back to Blog Anchor */}
           <div className="mb-10">
             <a 
-              href="/blog" 
+              href="/blog/" 
               className="font-mono text-[10px] tracking-widest text-text-secondary hover:text-accent inline-flex items-center gap-1.5 transition-colors cursor-pointer group font-semibold"
             >
               <svg className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">

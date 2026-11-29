@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
           {t.contact.text}
         </p>
         <a 
-          href="/archive" 
+          href="/archive/" 
           className="font-mono text-[10px] tracking-widest text-text-secondary hover:text-accent border-b border-transparent hover:border-accent transition-all duration-300 uppercase inline-flex items-center gap-1.5"
         >
           {lang === 'es' ? 'Directorio de Ingeniería' : 'Engineering Archive'} 

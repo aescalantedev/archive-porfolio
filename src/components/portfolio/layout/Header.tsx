@@ -88,7 +88,7 @@ export const Header: React.FC = () => {
     { id: 'index',          label: lang === 'es' ? 'Inicio'     : 'Home',    href: '/' },
     { id: 'projects',       label: lang === 'es' ? 'Proyectos'  : 'Projects', href: '/#works' },
     { id: 'infrastructure', label: lang === 'es' ? 'Habilidades': 'Skills',   href: '/#infrastructure' },
-    { id: 'manifesto',      label: 'Blog',                                    href: '/blog' },
+    { id: 'manifesto',      label: 'Blog',                                    href: '/blog/' },
   ];
 
   return (

@@ -68,7 +68,7 @@ export const Works: React.FC = () => {
               : 'The main showroom only features a curated selection. Discover dozens of public repositories, open-source packages, and experiments in the Engineering Archive.'}
           </p>
           <a 
-            href="/archive" 
+            href="/archive/" 
             className="font-mono text-[10px] md:text-xs tracking-widest uppercase px-8 py-4 rounded-full transition-all duration-300 cursor-pointer flex items-center gap-3 font-bold bg-accent text-white border border-accent hover:bg-accent/90 hover:scale-[1.03] shadow-lg shadow-accent/20 group"
           >
             {lang === 'es' ? 'Ir al Directorio de Ingeniería' : 'View Engineering Archive'} 
@@ -87,7 +87,7 @@ const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
   let mediaSrc = project.image || project.platforms?.[0]?.image || '/images/placeholder.jpg';
   
   return (
-    <a href={`/project/${project.id}`} className="block w-full h-full group">
+    <a href={`/project/${project.id}/`} className="block w-full h-full group">
       <div className="h-full bg-bg-primary border border-border-custom/30 rounded-[24px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] hover:border-border-custom/60 flex flex-col w-full active:scale-[0.98] lg:hover:-translate-y-1 transition-all duration-300">
         
         {/* Top Image */}

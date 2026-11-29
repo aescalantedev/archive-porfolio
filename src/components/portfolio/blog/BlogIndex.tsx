@@ -91,7 +91,7 @@ const BlogIndexContent: React.FC<BlogIndexProps> = ({ posts }) => {
                   className="group relative border border-border-custom/50 bg-bg-secondary/20 rounded-2xl overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:border-accent/40 transition-all duration-300 glass-panel flex flex-col justify-between h-full"
                 >
                   {/* Top Cover Image or Minimalist Architectural Banner */}
-                  <a href={`/blog/${post.slug}`} className="block w-full h-48 lg:h-52 bg-bg-secondary relative overflow-hidden border-b border-border-custom/30">
+                  <a href={`/blog/${post.slug}/`} className="block w-full h-48 lg:h-52 bg-bg-secondary relative overflow-hidden border-b border-border-custom/30">
                     {post.image ? (
                       <img
                         src={post.image}
@@ -131,7 +131,7 @@ const BlogIndexContent: React.FC<BlogIndexProps> = ({ posts }) => {
 
                       {/* Title */}
                       <h3 className="font-heading font-extrabold text-xl lg:text-2xl tracking-tight text-text-primary group-hover:text-accent transition-colors duration-200 mb-3 uppercase line-clamp-2">
-                        <a href={`/blog/${post.slug}`} className="cursor-pointer focus:outline-none">
+                        <a href={`/blog/${post.slug}/`} className="cursor-pointer focus:outline-none">
                           {post.title}
                         </a>
                       </h3>
@@ -163,7 +163,7 @@ const BlogIndexContent: React.FC<BlogIndexProps> = ({ posts }) => {
 
                       {/* Action button */}
                       <a
-                        href={`/blog/${post.slug}`}
+                        href={`/blog/${post.slug}/`}
                         className="font-mono text-[10px] tracking-widest text-text-primary hover:text-accent flex items-center gap-1.5 transition-all duration-200 group-hover:translate-x-1 cursor-pointer font-bold shrink-0"
                       >
                         {lang === 'es' ? 'LEER' : 'READ'}
